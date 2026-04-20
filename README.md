@@ -1,6 +1,6 @@
 # LangSmith 예제 코드
 
-블로그 포스트 **[[AI Agent] LangSmith | 우리는 AI 에이전트가 뭘 하는지 알고 있을까?]** 의 예제 코드입니다.
+[블로그 포스트](https://hi2world.tistory.com/entry/AI-Agent-LangSmith-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EA%B0%80-%EB%AD%98%ED%95%98%EA%B3%A0-%EC%9E%88%EB%8A%94%EC%A7%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B3%BC-%EC%88%98-%EC%9E%88%EC%9D%84%EA%B9%8C)의 예제 코드입니다.
 
 ## 구조
 
